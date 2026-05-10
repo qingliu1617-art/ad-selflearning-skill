@@ -1,0 +1,89 @@
+ AD 课 · 核心论文与资源清单
+> 来源：行业一线视角
+> 核心观点：**行业过去5年几乎所有的创新都来源于 Tesla**，他们的论文和发布会值得重点研究
+
+---
+
+## 1. BEV Transformer
+
+**Tesla AI Day 2021** — 行业第一次详细讲解 BEV Transformer
+- 视频：https://www.youtube.com/watch?v=j0z4FweCy4M
+
+**BEVFormer 论文**（非 Tesla，但基本还原了 Tesla AI Day 讲的 BEV Transformer）
+- 论文：https://arxiv.org/abs/2211.10439
+- 代码：https://github.com/fundamentalvision/BEVFormer
+
+---
+
+## 2. OCC（Occupancy Network）
+
+**Tesla AI Day 2022** — 第一次提出 OCC 网络，更完整讲解了智驾全流程
+- 视频：https://www.youtube.com/watch?v=ODSJsviD_SU
+
+**Tesla 工程师讲 OCC 原理**（CVPR 2023 Workshop）
+- 视频：https://www.youtube.com/watch?v=6x-Xb_uT7ts
+
+**MonoScene 论文**（细粒度原理介绍）
+- 论文：https://arxiv.org/abs/2112.00726
+
+**OccDepth 论文**（旷视，优质代码实现）
+- 论文：https://arxiv.org/pdf/2302.13540
+- 代码：https://github.com/megvii-research/OccDepth
+
+---
+
+## 3. 端到端（End-to-End）
+
+**综述文章**（UniAD 团队写的，很有代表性）
+- 论文：https://arxiv.org/abs/2306.16927
+- 标题：End-to-end Autonomous Driving: Challenges and Frontiers
+
+**UniAD**（CVPR 2023 Best Paper，商汤+地平线，第一个以自动驾驶为代表获得 CVPR 最佳论文）
+- 论文：https://arxiv.org/abs/2212.10156
+- 代码：https://github.com/OpenDriveLab/UniAD
+
+**Hydra-MDP**（NVIDIA，2024 CVPR 挑战赛第一）
+- 论文：https://arxiv.org/pdf/2406.06978
+- 代码：暂未开源
+
+---
+
+## 4. 数据闭环
+
+**数据闭环报告**（顾名思义：如何自动化处理智驾数据、训练智驾模型）
+- 参考：https://blog.csdn.net/qq_29462849/article/details/120426430
+
+---
+
+## 5. 云端 3D 重建（用于 SFT 和测试数据）
+
+**3D Gaussian Splatting**（已垄断智驾 3D 重建技术，完美替代 NeRF）
+- 论文：https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/3d_gaussian_splatting_high.pdf
+- 代码：https://github.com/graphdeco-inria/gaussian-splatting
+
+---
+
+## 6. 数据集
+
+**nuScenes**（最常用的开源自驾数据集）
+- 下载：https://www.nuscenes.org/nuscenes#download
+- 榜单（实时查看最新方法）：https://www.nuscenes.org/object-detection?externalData=all&mapData=all&modalities=Any
+
+---
+## 7. Ashok 演讲
+
+
+
+
+
+## 课程对应关系
+
+| 资源 | 对应课程关卡 |
+|------|-------------|
+| Tesla AI Day 2021 + BEVFormer | 第四关：BEV革命 |
+| Tesla AI Day 2022 + OCC 系列 | 第四关延伸 / 第五关 |
+| 端到端综述 + UniAD | 第五关：端到端 |
+| Hydra-MDP | 第五关进阶 |
+| 数据闭环报告 | 第九关：战略判断 |
+| 3DGS | 第七关：世界模型延伸 |
+| nuScenes | 第二关：感知（动手demo） |
